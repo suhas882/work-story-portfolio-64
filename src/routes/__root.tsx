@@ -81,21 +81,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Venkat Sathwik — Video Editor & Motion Graphics Designer" },
+      { title: "Venkat Sathwik Kothamasu — Video Editor & Motion Graphics Designer" },
       {
         name: "description",
         content:
-          "Independent video editor and motion graphics designer building visual worlds where type, rhythm, and space move as one.",
+          "Video editor and motion graphics designer based in Chirala, Andhra Pradesh, creating corporate video content and motion graphics.",
       },
-      { name: "author", content: "Lovable" },
+      { name: "author", content: "Venkat Sathwik Kothamasu" },
       {
         property: "og:title",
-        content: "Venkat Sathwik — Video Editor & Motion Graphics Designer",
+        content: "Venkat Sathwik Kothamasu — Video Editor & Motion Graphics Designer",
       },
       {
         property: "og:description",
         content:
-          "Independent video editor and motion graphics designer building visual worlds where type, rhythm, and space move as one.",
+          "Video editor and motion graphics designer based in Chirala, Andhra Pradesh, creating corporate video content and motion graphics.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
