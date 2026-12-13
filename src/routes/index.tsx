@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import type { MouseEvent } from "react";
 
 const pageTitle = "Venkat Sathwik Kothamasu — Video Editor & Motion Graphics Designer";
 const pageDescription =
@@ -92,20 +93,40 @@ function SectionIntro({
 }
 
 function Index() {
+  const navigate = Route.useNavigate();
+  const handleSectionClick = (hash: string) => (event: MouseEvent<HTMLAnchorElement>) => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+      return;
+    }
+
+    event.preventDefault();
+    const target = document.getElementById(hash);
+    if (!target) return;
+
+    void navigate({ to: "/", hash, resetScroll: false, hashScrollIntoView: false }).then(() => {
+      window.requestAnimationFrame(() => {
+        target.scrollIntoView({
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+          block: "start",
+        });
+      });
+    });
+  };
+
   return (
     <main className="portfolio-shell">
       <div className="portfolio-grain" aria-hidden="true" />
       <header className="site-header">
-        <Link className="brand" to="/" hash="top" aria-label="Venkat Sathwik Kothamasu, home">
+        <Link className="brand" to="/" hash="top" onClick={handleSectionClick("top")} aria-label="Venkat Sathwik Kothamasu, home">
           <span className="brand-mark">VS<span>°</span></span>
           <span className="brand-copy">VENKAT SATHWIK<br />KOTHAMASU</span>
         </Link>
         <p className="header-focus">VIDEO <i /> MOTION <i /> STORY</p>
         <nav className="site-nav" aria-label="Primary navigation">
-          <Link to="/" hash="expertise">EXPERTISE</Link>
-          <Link to="/" hash="experience">EXPERIENCE</Link>
-          <Link to="/" hash="education">EDUCATION</Link>
-          <Link to="/" hash="contact">CONTACT</Link>
+          <Link to="/" hash="expertise" onClick={handleSectionClick("expertise")}>EXPERTISE</Link>
+          <Link to="/" hash="experience" onClick={handleSectionClick("experience")}>EXPERIENCE</Link>
+          <Link to="/" hash="education" onClick={handleSectionClick("education")}>EDUCATION</Link>
+          <Link to="/" hash="contact" onClick={handleSectionClick("contact")}>CONTACT</Link>
         </nav>
       </header>
 
@@ -122,10 +143,10 @@ function Index() {
             with visual storytelling, thoughtful editing, and a technical eye for form.
           </p>
           <div className="hero-actions">
-            <Link className="button button--primary" to="/" hash="expertise">
+            <Link className="button button--primary" to="/" hash="expertise" onClick={handleSectionClick("expertise")}>
               Explore my craft <span aria-hidden="true">↘</span>
             </Link>
-            <Link className="button button--quiet" to="/" hash="contact">
+            <Link className="button button--quiet" to="/" hash="contact" onClick={handleSectionClick("contact")}>
               Start a conversation <span aria-hidden="true">↗</span>
             </Link>
           </div>
@@ -345,9 +366,9 @@ function Index() {
       </section>
 
       <footer className="site-footer">
-        <Link className="footer-brand" to="/" hash="top">VS<span>°</span></Link>
+        <Link className="footer-brand" to="/" hash="top" onClick={handleSectionClick("top")}>VS<span>°</span></Link>
         <p>VENKAT SATHWIK KOTHAMASU <i /> VIDEO EDITOR / MOTION GRAPHICS DESIGNER</p>
-        <Link to="/" hash="top" className="back-to-top">BACK TO TOP ↑</Link>
+        <Link to="/" hash="top" className="back-to-top" onClick={handleSectionClick("top")}>BACK TO TOP ↑</Link>
       </footer>
     </main>
   );
