@@ -1,0 +1,93 @@
+[
+  {
+    "capability": "code",
+    "source": "GitHub repository: one React and CSS portfolio page",
+    "outcome": "migrate",
+    "status": "in_progress",
+    "next_action": "Port the page into the existing TanStack Start route and verify desktop and phone layouts."
+  },
+  {
+    "capability": "schema",
+    "source": "No database schema or data provider detected in the inspected repository.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "records",
+    "source": "No database or record export detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "auth identities",
+    "source": "No sign-in or account system detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "authorization",
+    "source": "No user roles or access rules detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "The repository includes one favicon asset; the page artwork is CSS-generated.",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Retain the favicon if suitable and keep the visual artwork in CSS."
+  },
+  {
+    "capability": "external providers",
+    "source": "No production integrations detected; Figma variables are source build metadata.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "public endpoints",
+    "source": "No application API routes detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "callbacks and webhooks",
+    "source": "None detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "schedules",
+    "source": "None detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "secrets",
+    "source": "No application secrets or environment files detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "cutover",
+    "source": "Static portfolio with no connected production services.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "verification",
+    "source": "The imported preview has not yet been checked.",
+    "outcome": "verify",
+    "status": "pending",
+    "next_action": "Check the build, preview visuals, navigation anchors, and contact link on desktop and phone."
+  }
+]
