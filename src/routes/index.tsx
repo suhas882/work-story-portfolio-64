@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 
 const pageTitle = "Venkat Sathwik Kothamasu — Video Editor & Motion Graphics Designer";
 const pageDescription =
@@ -96,16 +96,16 @@ function Index() {
     <main className="portfolio-shell">
       <div className="portfolio-grain" aria-hidden="true" />
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Venkat Sathwik Kothamasu, home">
+        <Link className="brand" to="/" hash="top" aria-label="Venkat Sathwik Kothamasu, home">
           <span className="brand-mark">VS<span>°</span></span>
           <span className="brand-copy">VENKAT SATHWIK<br />KOTHAMASU</span>
-        </a>
+        </Link>
         <p className="header-focus">VIDEO <i /> MOTION <i /> STORY</p>
         <nav className="site-nav" aria-label="Primary navigation">
-          <a href="#expertise">EXPERTISE</a>
-          <a href="#experience">EXPERIENCE</a>
-          <a href="#education">EDUCATION</a>
-          <a href="#contact">CONTACT</a>
+          <Link to="/" hash="expertise">EXPERTISE</Link>
+          <Link to="/" hash="experience">EXPERIENCE</Link>
+          <Link to="/" hash="education">EDUCATION</Link>
+          <Link to="/" hash="contact">CONTACT</Link>
         </nav>
       </header>
 
@@ -122,12 +122,12 @@ function Index() {
             with visual storytelling, thoughtful editing, and a technical eye for form.
           </p>
           <div className="hero-actions">
-            <a className="button button--primary" href="#expertise">
+            <Link className="button button--primary" to="/" hash="expertise">
               Explore my craft <span aria-hidden="true">↘</span>
-            </a>
-            <a className="button button--quiet" href="#contact">
+            </Link>
+            <Link className="button button--quiet" to="/" hash="contact">
               Start a conversation <span aria-hidden="true">↗</span>
-            </a>
+            </Link>
           </div>
           <div className="hero-facts">
             <div>
@@ -345,9 +345,9 @@ function Index() {
       </section>
 
       <footer className="site-footer">
-        <a className="footer-brand" href="#top">VS<span>°</span></a>
+        <Link className="footer-brand" to="/" hash="top">VS<span>°</span></Link>
         <p>VENKAT SATHWIK KOTHAMASU <i /> VIDEO EDITOR / MOTION GRAPHICS DESIGNER</p>
-        <a href="#top" className="back-to-top">BACK TO TOP ↑</a>
+        <Link to="/" hash="top" className="back-to-top">BACK TO TOP ↑</Link>
       </footer>
     </main>
   );
