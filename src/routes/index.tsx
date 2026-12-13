@@ -250,7 +250,7 @@ function Index() {
           <SectionIntro
             number="02"
             eyebrow="STUDIO EXPERIENCE"
-            title="A year shaping the frame."
+            title="Making ideas move at Fly High."
             description="Creative visual content, corporate video, and motion graphics—built through focused post-production."
           />
           <span className="screen-reader-heading" id="experience-title">Professional experience</span>
@@ -258,7 +258,7 @@ function Index() {
             <div className="experience-card__date">
               <span>SEPTEMBER 2025</span>
               <i />
-              <span>SEPTEMBER 2026</span>
+              <span>PRESENT</span>
             </div>
             <div className="experience-card__content">
               <div className="experience-card__heading">
