@@ -1729,8 +1729,8 @@ a {
 
   .site-nav {
     gap: 8px;
-    font-size: 6.5px;
-    letter-spacing: 0.08em;
+    font-size: 7.5px;
+    letter-spacing: 0.07em;
   }
 
   .hero-section {
@@ -1740,6 +1740,24 @@ a {
 
   .hero-title {
     font-size: clamp(56px, 13.5vw, 64px);
+  }
+
+  .hero-art {
+    right: -10%;
+    bottom: -12%;
+    width: 88vw;
+    opacity: 0.5;
+  }
+
+  .art-axis,
+  .art-caption {
+    display: none;
+  }
+
+  .hero-scroll {
+    right: auto;
+    bottom: 22px;
+    left: 20px;
   }
 
   .hero-facts {
