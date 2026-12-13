@@ -3,8 +3,8 @@
     "capability": "code",
     "source": "GitHub repository: one React and CSS portfolio page",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Port the page into the existing TanStack Start route and verify desktop and phone layouts."
+    "status": "verified",
+    "next_action": "None; the page and its known interactions passed desktop and phone preview checks."
   },
   {
     "capability": "schema",
@@ -36,17 +36,17 @@
   },
   {
     "capability": "uploaded file bytes",
-    "source": "The repository includes one favicon asset; the page artwork is CSS-generated.",
+    "source": "The repository includes a Figma-style favicon; the page artwork is CSS-generated.",
     "outcome": "migrate",
-    "status": "pending",
-    "next_action": "Retain the favicon if suitable and keep the visual artwork in CSS."
+    "status": "verified",
+    "next_action": "The supplied icon was resized to 64x64 and retained; visual artwork remains CSS-generated."
   },
   {
     "capability": "external providers",
-    "source": "No production integrations detected; Figma variables are source build metadata.",
-    "outcome": "not_applicable",
+    "source": "No production integrations detected; the Figma-hosted font URL is the only external runtime asset.",
+    "outcome": "preserve",
     "status": "verified",
-    "next_action": "None."
+    "next_action": "The font URL returned HTTP 200 and rendered without browser errors."
   },
   {
     "capability": "public endpoints",
@@ -85,9 +85,9 @@
   },
   {
     "capability": "verification",
-    "source": "The imported preview has not yet been checked.",
+    "source": "Desktop and phone preview checks passed; no published source-site URL was provided for direct comparison.",
     "outcome": "verify",
-    "status": "pending",
-    "next_action": "Check the build, preview visuals, navigation anchors, and contact link on desktop and phone."
+    "status": "partially_verified",
+    "next_action": "Share the published portfolio URL if a direct source-to-preview comparison is needed."
   }
 ]
