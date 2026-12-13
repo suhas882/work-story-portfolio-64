@@ -81,11 +81,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Venkat Sathwik — Video Editor & Motion Graphics Designer" },
+      {
+        name: "description",
+        content:
+          "Independent video editor and motion graphics designer building visual worlds where type, rhythm, and space move as one.",
+      },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      {
+        property: "og:title",
+        content: "Venkat Sathwik — Video Editor & Motion Graphics Designer",
+      },
+      {
+        property: "og:description",
+        content:
+          "Independent video editor and motion graphics designer building visual worlds where type, rhythm, and space move as one.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
@@ -95,7 +106,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
     ],
   }),
   shellComponent: RootShell,
