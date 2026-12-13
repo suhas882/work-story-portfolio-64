@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the portfolio in `src/routes/index.tsx`; keep its visual system and CSS-generated artwork in `src/styles.css` so the motion design stays in one-page context.

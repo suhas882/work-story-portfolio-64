@@ -1,0 +1,93 @@
+[
+  {
+    "capability": "code",
+    "source": "GitHub repository: one React and CSS portfolio page",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "None; the page and its known interactions passed desktop and phone preview checks."
+  },
+  {
+    "capability": "schema",
+    "source": "No database schema or data provider detected in the inspected repository.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "records",
+    "source": "No database or record export detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "auth identities",
+    "source": "No sign-in or account system detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "authorization",
+    "source": "No user roles or access rules detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "The repository includes a Figma-style favicon; the page artwork is CSS-generated.",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "The supplied icon was resized to 64x64 and retained; visual artwork remains CSS-generated."
+  },
+  {
+    "capability": "external providers",
+    "source": "No production integrations detected; the Figma-hosted font URL is the only external runtime asset.",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "The font URL returned HTTP 200 and rendered without browser errors."
+  },
+  {
+    "capability": "public endpoints",
+    "source": "No application API routes detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "callbacks and webhooks",
+    "source": "None detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "schedules",
+    "source": "None detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "secrets",
+    "source": "No application secrets or environment files detected.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "cutover",
+    "source": "Static portfolio with no connected production services.",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "verification",
+    "source": "Desktop and phone preview checks passed; no published source-site URL was provided for direct comparison.",
+    "outcome": "verify",
+    "status": "partially_verified",
+    "next_action": "Share the published portfolio URL if a direct source-to-preview comparison is needed."
+  }
+]
